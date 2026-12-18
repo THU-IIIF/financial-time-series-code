@@ -1,0 +1,11 @@
+# 第9章正文代码清单
+experiment: news_sentiment_increment
+target: {universe: CSI800, label: excess_return, horizon: 1d}
+info_boundary: {news_usable_after: publish_time + 5min,
+                signal_effective: next_session_open}
+split: {train: 2014-2019, valid: 2020-2021, test: 2022-2024}
+baseline:  {features: [price_volume], model: ridge}
+candidate: {features: [price_volume, news_sentiment], model: ridge}
+fixed: [target, split, info_boundary, model]  # 不得改变
+metrics: [rank_ic, ls_spread_net]               # 事先确定
+stop_if: {test_used: true}    # 测试区间只评价一次

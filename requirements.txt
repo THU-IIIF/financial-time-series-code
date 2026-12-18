@@ -1,0 +1,18 @@
+# 《金融市场时序数据分析与处理》代码依赖（Python >= 3.9）
+# 安装：pip install -r requirements.txt
+
+# 核心依赖：全书各章
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+statsmodels>=0.14      # 第3—4章 ARIMA/VAR/SVAR/VECM、协整与平稳性检验
+scikit-learn>=1.3      # 第5、7、8章 机器学习模型与时序交叉验证
+arch>=6.2              # 第3章 GARCH 族模型
+
+# 梯度提升：第5、7章部分片段
+xgboost>=2.0
+lightgbm>=4.0
+
+# 深度学习：第6章（RNN/LSTM/GRU、Transformer、DeepLOB、多模态）
+# 如需 GPU 版本，请按 https://pytorch.org 的说明选择对应 CUDA 版本安装
+torch>=2.1

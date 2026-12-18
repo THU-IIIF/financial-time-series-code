@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "《金融市场时序数据分析与处理》配套代码"
+authors:
+  - family-names: "郦"
+    given-names: "金梁"
+  - family-names: "刘"
+    given-names: "彦超"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+url: "https://github.com/THU-IIIF/financial-time-series-code"
+abstract: "《金融市场时序数据分析与处理》（郦金梁、刘彦超）一书的配套代码，按九章整理，含正文代码清单、模拟数据生成脚本与完整实验脚本；数值实验数据均为模拟生成，不含真实市场数据。"
+keywords:
+  - financial time series
+  - 金融时序数据
+  - quantitative finance
+  - machine learning
